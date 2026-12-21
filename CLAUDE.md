@@ -17,7 +17,7 @@ Criada em 21/12/2026 a partir do book "Apresentação Cury Vendas" (PDF, 23 pág
 apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/` (flyer simples).
 
 ## Estrutura da página (index.html, arquivo único)
-1. Capa: R$ 4.675 a mais de R$ 20.000/mês, foto `img/showroom-atendimento.webp` (corretores atendendo no showroom, enviada em 21/12), cards flutuantes (+300 corretores, PIX R$ 5.225).
+1. Capa: R$ 4.675 a mais de R$ 20.000/mês, foto `img/showroom-atendimento.webp` (corretores atendendo no showroom, enviada em 21/12), card flutuante PIX R$ 5.225 (o de "+300 corretores" foi removido em 21/12).
 2. Números: R$ 2,5 bi lançamentos, 7.200 aptos 2026, R$ 2,7 bi projeção, +60 anos/120 mil unidades.
 3. Dor (salário com teto, corretor sozinho, carreira sem rumo).
 4. Por que Cury (produto com mapa `img/porto-maravilha-residenciais.webp` ampliável ao tocar, stands com foto do showroom, sede, ADEMI 2025, CAIXA).
