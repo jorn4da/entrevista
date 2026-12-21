@@ -27,7 +27,7 @@ apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/`
    Estagiário 1,7% (até R$ 700 mil), Definitivo 1,9%, Coordenador 2,0%, Gerente 0,7% (a partir de R$ 1 mi).
 8. Estrutura (autônomo, comercial, Fórmula Cury, App Cury Corretor + Astro IA, studio, filmmaker com drone, gestor de tráfego grátis).
 9. Premiações e reconhecimento + galeria.
-10. Pontos de venda (6 com foto + 4 em cartão).
+10. Pontos de venda (6 com foto + 3 em cartão; Stand Porto Imperial/São Cristóvão removido em 21/12, não existe mais).
 11. Liderança: Renato Vieira + Aritan (sem botão).
 12. Para quem é / não é. 13. FAQ (7 objeções). 14. Próximos passos (entrevista, TTI/CRECI, Fórmula Cury, primeiro plantão).
 
