@@ -28,7 +28,7 @@ apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/`
 8. Estrutura (autônomo, comercial, Fórmula Cury, App Cury Corretor + Astro IA, studio, filmmaker com drone, gestor de tráfego grátis).
 9. Premiações e reconhecimento + galeria.
 10. Pontos de venda (6 com foto + 3 em cartão; Stand Porto Imperial/São Cristóvão removido em 21/12, não existe mais).
-11. Liderança: Renato Vieira + Aritan (sem botão).
+11. Quem conduz o processo seletivo: só o Aritan (texto dele de 21/12: Gerente de Negócios, +15 anos, Direcional/Realiza/Via Sul/MP/CURY). Card do superintendente Renato Vieira removido em 21/12.
 12. Para quem é / não é. 13. FAQ (7 objeções). 14. Próximos passos (entrevista, TTI/CRECI, Fórmula Cury, primeiro plantão).
 
 ## Formulário
