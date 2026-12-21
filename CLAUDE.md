@@ -45,5 +45,6 @@ Candidato não é lead: nada vai para LEADS/ACOMPANHAMENTO nem planilha.
 
 ## Repositório e publicação
 - GitHub: https://github.com/jorn4da/entrevista (main). Pasta local: `~/Claude/Projects/Programador | SITE E LANDING PAGE/entrevista`.
-- Publicar: `PUBLICAR-ENTREVISTA.command`. Hospedagem Netlify ainda não criada (conectar o repo, sem build, publish raiz).
+- NO AR: https://propostacorretor.netlify.app (projeto Netlify `propostacorretor`, id f0adc85d-4dc4-4008-9358-2ddbcd356d6e, time imoveisjornada). Ligado ao repo, branch main: cada push publica sozinho em ~1 min.
+- Publicar: `PUBLICAR-ENTREVISTA.command`. Netlify Forms desligado (não há formulário).
 - Nunca commitar vídeo original nem .env.
