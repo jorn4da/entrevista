@@ -23,7 +23,7 @@ apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/`
 4. Por que Cury (produto com mapa `img/porto-maravilha-residenciais.webp` ampliável ao tocar, stands com foto do showroom, sede, ADEMI 2025, CAIXA).
 5. Plano de carreira (escada de 7 níveis) + "Sem experiência? Nós treinamos".
 6. Categorias em abas: Start, Estagiário, Definitivo, Coordenador, Gerente (requisitos, CRECI, investimento, horários).
-7. Simulador de ganhos (slider R$ 250 mil a R$ 10 mi) + tabela completa. Taxas da tabela oficial:
+7. Simulador de ganhos por imóvel de R$ 275 mil (slider 1 a 36 imóveis, desde 21/12 16h47) + tabela completa. Taxas da tabela oficial:
    Estagiário 1,7% (até R$ 700 mil), Definitivo 1,9%, Coordenador 2,0%, Gerente 0,7% (a partir de R$ 1 mi).
 8. Estrutura (autônomo, comercial, Fórmula Cury, App Cury Corretor + Astro IA, studio, filmmaker com drone, gestor de tráfego grátis).
 9. Premiações e reconhecimento + galeria.
