@@ -12,7 +12,7 @@ Executar no MacBook Air (notebook só se o Aritan pedir).
 APRESENTAÇÃO da proposta para quem JÁ SE INSCREVEU (decisão do Aritan, 21/12/2026 16h12):
 sem formulário, sem link ou botão de inscrição. Funciona como slides: 14 páginas, botões Voltar e Avançar,
 bolinhas, contador "1 / 14", barra de progresso, setas do teclado e deslizar no celular. Link direto: `#p7` abre a página 7.
-Cury Vendas (superintendência Renato Vieira), processo seletivo conduzido pelo Aritan.
+Cury Vendas, processo seletivo conduzido pelo Aritan. Título da aba: "Apresentação Cury Vendas" (21/12).
 Criada em 21/12/2026 a partir do book "Apresentação Cury Vendas" (PDF, 23 páginas) e da
 apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/` (flyer simples).
 
