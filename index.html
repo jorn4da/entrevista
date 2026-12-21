@@ -259,6 +259,10 @@ main>section.slide>.wrap{flex:none}
 .passos-final h3{font-size:17px;margin-bottom:6px}.passos-final p{color:var(--mut);font-size:14px}
 .rod{color:#6F7C97;font-size:12px;margin-top:40px}.rod a{color:#9FB0CF}
 .nums{padding:96px 0 120px}
+.zoom{position:fixed;inset:0;z-index:100;background:rgba(2,6,17,.94);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.zoom.on{display:flex}
+.zoom img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain}
+.zoom button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.1);color:#fff;font-size:22px;cursor:pointer}
 /* barra fixa celular */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(4,10,24,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line2);transform:translateY(110%);transition:transform .3s}
 .bar.on{transform:none}
@@ -366,7 +370,7 @@ main>section.slide>.wrap{flex:none}
    <p class="lead">Você atua com uma estrutura que poucas imobiliárias do Brasil conseguem oferecer.</p>
   </div>
   <div class="grid">
-   <div class="ph reveal"><img src="img/stand-maquete.webp" alt="Clientes visitando a maquete no stand" loading="lazy"><div><b>Produto com alta demanda</b>1 novo lançamento todo mês</div></div>
+   <div class="ph reveal"><img src="img/porto-maravilha-residenciais.webp" alt="Mapa dos residenciais Cury no Porto Maravilha" loading="lazy" data-zoom title="Toque para ampliar" style="object-position:left center;cursor:zoom-in"><div><b>Produto com alta demanda</b>1 novo lançamento todo mês<small style="display:block;color:var(--gold2);font-size:12px;margin-top:4px">🔍 Toque no mapa para ampliar</small></div></div>
    <div class="ph reveal"><img src="img/showroom-atendimento.webp" alt="Corretores atendendo clientes no showroom Cury do Porto Maravilha" loading="lazy"><div><b>Stands de alto fluxo</b>Cliente entrando todos os dias</div></div>
    <div class="ph reveal"><img src="img/sede-centro.webp" alt="Sede da Cury Vendas no Centro do Rio" loading="lazy"><div><b>Sede no Centro RJ</b>Estrutura física robusta</div></div>
    <div class="ph reveal"><img src="img/ademi-premio.webp" alt="Cury no palco do Prêmio ADEMI" loading="lazy"><div><b>Empresa do Ano 2025</b>Prêmio ADEMI RJ</div></div>
@@ -668,6 +672,7 @@ main>section.slide>.wrap{flex:none}
 
 
 
+<div class="zoom" id="zoom" role="dialog" aria-label="Imagem ampliada"><button aria-label="Fechar">×</button><img alt=""></div>
 <div class="prog" aria-hidden="true"><i id="prog"></i></div>
 <nav class="nav" aria-label="Navegação da apresentação">
  <button class="nb" id="prev" aria-label="Página anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M11 18l-6-6 6-6"/></svg><span>Voltar</span></button>
@@ -738,8 +743,12 @@ main>section.slide>.wrap{flex:none}
   cont.textContent=(k+1)+' / '+S.length;prog.style.width=((k+1)/S.length*100)+'%';
   if(history.replaceState)history.replaceState(null,'','#p'+(k+1));
   if(!silent)ev('pagina_apresentacao',{pagina:k+1})}
+ var zm=document.getElementById('zoom'),zi=zm.querySelector('img');
+ document.querySelectorAll('[data-zoom]').forEach(function(im){im.addEventListener('click',function(){zi.src=im.src;zi.alt=im.alt;zm.classList.add('on')})});
+ zm.addEventListener('click',function(){zm.classList.remove('on')});
  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
  document.addEventListener('keydown',function(e){if(e.target.matches('input,select,textarea'))return;
+  if(zm.classList.contains('on')){if(e.key==='Escape')zm.classList.remove('on');return}
   if(e.key==='ArrowRight'||e.key==='PageDown'){go(cur+1);e.preventDefault()}if(e.key==='ArrowLeft'||e.key==='PageUp'){go(cur-1);e.preventDefault()}});
  var tx=0,ty=0;document.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
  document.addEventListener('touchend',function(e){if(e.target.closest('input[type=range],.tbl'))return;var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
