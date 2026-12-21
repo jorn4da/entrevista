@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Seja Corretor Cury Vendas | Time Renato Vieira | Agende sua entrevista</title>
-<meta name="description" content="Ganhe de R$ 4.500 a mais de R$ 20.000 por mês vendendo imóveis na maior operação imobiliária do Rio de Janeiro. Treinamento, leads, estrutura e plano de carreira. Agende sua entrevista.">
+<title>Apresentação Cury Vendas | Time Renato Vieira</title>
+<meta name="description" content="Ganhe de R$ 4.500 a mais de R$ 20.000 por mês vendendo imóveis na maior operação imobiliária do Rio de Janeiro. Treinamento, leads, estrutura e plano de carreira.">
 <meta name="theme-color" content="#040A18">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vaga aberta: Corretor de Imóveis Cury Vendas (Rio e Niterói)">
 <meta property="og:description" content="Sem experiência, nós treinamos. Já vende, nós aceleramos. Leads, stands de alto fluxo e plano de carreira até Gerente.">
-<meta property="og:image" content="img/time-renato.webp">
+<meta property="og:image" content="img/showroom-atendimento.webp">
 <link rel="preload" href="fonts/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="img/logo-cury-vendas.png">
@@ -65,7 +65,7 @@ h3{font-size:20px;font-weight:700}
 .top .btn{padding:11px 18px;font-size:14px}
 
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;background:radial-gradient(1200px 600px at 75% 30%,rgba(47,107,255,.22),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(201,164,106,.12),transparent 60%),var(--bg);overflow:hidden}
+.hero{background:radial-gradient(1200px 600px at 75% 30%,rgba(47,107,255,.22),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(201,164,106,.12),transparent 60%),var(--bg);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:rgba(59,209,127,.1);border:1px solid rgba(59,209,127,.35);color:#9BF0C1;padding:7px 14px;border-radius:999px;margin-bottom:20px}
 .pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(59,209,127,.7);animation:pulse 1.8s infinite}
@@ -77,7 +77,7 @@ h3{font-size:20px;font-weight:700}
 .trust span{display:flex;align-items:center;gap:7px}
 .trust b{color:var(--gold2)}
 .hero-img{position:relative}
-.hero-img img{border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6);aspect-ratio:4/5;max-height:min(74vh,680px);object-fit:cover;object-position:center 20%;width:100%}
+.hero-img img{border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6);aspect-ratio:4/3.4;max-height:min(66vh,620px);object-fit:cover;object-position:62% center;width:100%}
 .float{position:absolute;background:rgba(7,19,49,.92);border:1px solid var(--line);backdrop-filter:blur(8px);border-radius:16px;padding:14px 16px;box-shadow:0 16px 40px rgba(0,0,0,.5)}
 .float small{display:block;color:var(--mut);font-size:12px}
 .float strong{font-size:20px;color:#fff}
@@ -237,6 +237,28 @@ form .btn{width:100%}
 footer{text-align:center;color:#6F7C97;font-size:12.5px;padding:26px 0 110px;border-top:1px solid var(--line2)}
 footer a{color:#9FB0CF}
 
+/* apresentação */
+main>section.slide{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:96px 0 120px;display:none;margin:0;min-height:0}
+main>section.slide.act{display:flex;flex-direction:column;justify-content:safe center;animation:entra .45s ease}
+main>section.slide>.wrap{flex:none}
+@keyframes entra{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:none}}
+.top{background:rgba(4,10,24,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
+.cont{font-size:14px;font-weight:600;color:var(--mut);letter-spacing:.06em}
+.prog{position:fixed;left:0;right:0;top:70px;height:3px;background:rgba(255,255,255,.06);z-index:51}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width .35s}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(4vw,14px) calc(12px + env(safe-area-inset-bottom));background:rgba(4,10,24,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line2)}
+.nb{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-weight:700;font-size:15px;padding:14px 22px;border-radius:14px;border:1px solid var(--line2);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
+.nb svg{width:20px;height:20px}
+.nb-go{background:linear-gradient(135deg,#E5C68B,#B98F4E);color:#1A1205;border-color:transparent}
+.nb:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}
+.dots button{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.2);cursor:pointer;padding:0}
+.dots button.on{background:var(--gold2);width:24px;border-radius:9px}
+.passos-final{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:left}
+.passos-final b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(201,164,106,.14);border:1px solid var(--line);color:var(--gold2);margin-bottom:10px}
+.passos-final h3{font-size:17px;margin-bottom:6px}.passos-final p{color:var(--mut);font-size:14px}
+.rod{color:#6F7C97;font-size:12px;margin-top:40px}.rod a{color:#9FB0CF}
+.nums{padding:96px 0 120px}
 /* barra fixa celular */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(4,10,24,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line2);transform:translateY(110%);transition:transform .3s}
 .bar.on{transform:none}
@@ -250,20 +272,21 @@ footer a{color:#9FB0CF}
 }
 @media (max-width:860px){
  section{padding:64px 0}
- .hero{padding:96px 0 60px;min-height:auto}
  .hero .wrap,.nivel .wrap,.simbox,.form .wrap,.cat.on,.app,.prem .wrap>.grid,.lid .grid,.perfil .grid{grid-template-columns:1fr}
  .hero-img{max-width:440px;margin:0 auto;width:100%}
  .f1{left:-6px}.f2{right:-6px}
- .nums{margin-top:0;padding-top:10px}
  .nums .grid{grid-template-columns:1fr 1fr}
  .dor .grid,.loc .grid{grid-template-columns:1fr}
  .why .grid{grid-template-columns:1fr 1fr}
  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
- .top .btn-ghost{display:none}
- .bar{display:flex}
+ .passos-final{grid-template-columns:1fr 1fr}
+ .nb span{display:none}
+ .nb{padding:14px 18px}
+ .dots{gap:5px}.dots button{width:7px;height:7px}.dots button.on{width:16px}
 }
 @media (max-width:560px){
  .est .grid,.free,.mini{grid-template-columns:1fr}
+ .passos-final{grid-template-columns:1fr}
  .res{grid-template-columns:1fr 1fr}
  .res strong{font-size:21px}
  .pess{grid-template-columns:1fr}
@@ -277,18 +300,11 @@ footer a{color:#9FB0CF}
 </head>
 <body>
 
-<!-- formulário estático para o Netlify Forms detectar no deploy -->
-<form name="entrevista" data-netlify="true" netlify-honeypot="bot-field" hidden>
- <input name="bot-field"><input name="nome"><input name="whatsapp"><input name="idade"><input name="creci"><input name="experiencia"><input name="regiao"><input name="turno"><input name="inicio"><input name="categoria_sugerida"><input name="origem">
-</form>
 
 <header class="top" id="top">
  <div class="wrap">
-  <a href="#inicio" aria-label="Cury Vendas"><img src="img/logo-cury-vendas.png" alt="Cury Vendas" width="520" height="184"></a>
-  <div style="display:flex;gap:8px">
-   <a class="btn btn-ghost" href="#ganhos">Simular ganhos</a>
-   <a class="btn btn-gold" href="#entrevista" data-ev="cta_topo">Agendar entrevista</a>
-  </div>
+  <a href="#p1" onclick="return false" aria-label="Cury Vendas"><img src="img/logo-cury-vendas.png" alt="Cury Vendas" width="520" height="184"></a>
+  <div class="cont" id="cont">1 / 14</div>
  </div>
 </header>
 
@@ -298,14 +314,9 @@ footer a{color:#9FB0CF}
 <section class="hero">
  <div class="wrap">
   <div>
-   <span class="pill"><i></i> Vaga aberta · Rio de Janeiro e Niterói</span>
+   <span class="pill"><i></i> Apresentação da proposta · Rio de Janeiro e Niterói</span>
    <h1>Ganhe de <span class="gold">R$ 4.500 a mais de R$ 20.000</span> por mês vendendo imóveis na maior operação imobiliária do Rio.</h1>
    <p class="sub">A empresa que mais lança e mais vende imóveis no RJ está montando o time de 2026. Você entra com treinamento, leads, stands de alto fluxo e um plano de carreira que vai até Gerente.</p>
-   <div class="ctas">
-    <a class="btn btn-gold" href="#entrevista" data-ev="cta_hero">Quero agendar minha entrevista
-     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <a class="btn btn-ghost" href="#ganhos" data-ev="cta_simular">Simular quanto posso ganhar</a>
-   </div>
    <div class="trust">
     <span>🏆 <b>Empresa do Ano 2025</b> ADEMI RJ</span>
     <span>🏦 Parceria <b>CAIXA</b> em todos os empreendimentos</span>
@@ -313,7 +324,7 @@ footer a{color:#9FB0CF}
    </div>
   </div>
   <div class="hero-img">
-   <img src="img/time-renato.webp" alt="Time Renato Vieira da Cury Vendas reunido" width="1100" height="1375" fetchpriority="high">
+   <img src="img/showroom-atendimento.webp" alt="Corretores Cury Vendas atendendo clientes no showroom do Porto Maravilha" width="1600" height="900" fetchpriority="high">
    <div class="float f2"><small>Superintendência</small><strong>+300 corretores</strong></div>
    <div class="float f1"><div class="pix"><span>PIX</span><div><small>Comissão recebida · agora</small><strong>R$ 5.225,00</strong></div></div></div>
   </div>
@@ -412,7 +423,7 @@ footer a{color:#9FB0CF}
     <dl><dt>Requisitos</dt><dd>18 anos ou mais, ensino médio completo, redes sociais ativas, presença nos meetings</dd>
     <dt>CRECI</dt><dd>Não exigido</dd><dt>Investimento</dt><dd>Curso TTI: R$ 400 à vista ou 4x R$ 112,50</dd>
     <dt>Disponibilidade</dt><dd>Somente após matrícula no TTI e inscrição no CRECI</dd><dt>Ferramentas</dt><dd>Fórmula Cury obrigatória</dd></dl></div>
-   <div class="card ganho"><small class="tag" style="margin:0">Próximo passo</small><strong>Virar Estagiário e fazer a primeira venda</strong><p style="color:#C7D2E8">No Start você ainda não vende. É a porta de entrada para quem nunca atuou no mercado e quer começar do jeito certo.</p><a class="btn btn-gold" style="margin-top:18px" href="#entrevista" data-cat-pick="Start">Quero começar pelo Start</a></div>
+   <div class="card ganho"><small class="tag" style="margin:0">Próximo passo</small><strong>Virar Estagiário e fazer a primeira venda</strong><p style="color:#C7D2E8">No Start você ainda não vende. É a porta de entrada para quem nunca atuou no mercado e quer começar do jeito certo.</p></div>
   </div>
   <div class="cat" id="c2">
    <div class="card"><h3>Corretor Estagiário</h3><p class="slog">Sua primeira venda começa aqui</p>
@@ -420,7 +431,7 @@ footer a{color:#9FB0CF}
     <dl><dt>Requisitos</dt><dd>18 anos ou mais, ensino médio completo, redes sociais ativas, presença nos meetings</dd>
     <dt>CRECI</dt><dd>CRECI Estágio: inscrição R$ 276 (3x no cartão), carteira válida por 6 meses</dd><dt>Investimento</dt><dd>Curso TTI: R$ 400 à vista ou 4x R$ 112,50</dd>
     <dt>Disponibilidade</dt><dd>20 dias no mês, turnos 9h às 14h ou 14h às 19h, mínimo 2 fins de semana no mês</dd><dt>Ferramentas</dt><dd>App Cury Corretor e Fórmula Cury</dd></dl></div>
-   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Melhor comissão do mercado + premiação por venda + premiação por metas</strong><p style="color:#C7D2E8">Exemplo: vendendo R$ 400 mil no mês, a projeção é de <b style="color:#fff">R$ 6.800</b>.</p><a class="btn btn-gold" style="margin-top:18px" href="#entrevista" data-cat-pick="Corretor Estagiário">Quero entrar como Estagiário</a></div>
+   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Melhor comissão do mercado + premiação por venda + premiação por metas</strong><p style="color:#C7D2E8">Exemplo: vendendo R$ 400 mil no mês, a projeção é de <b style="color:#fff">R$ 6.800</b>.</p></div>
   </div>
   <div class="cat" id="c3">
    <div class="card"><h3>Corretor CRECI Definitivo</h3><p class="slog">Autonomia total para fechar negócio</p>
@@ -428,21 +439,21 @@ footer a{color:#9FB0CF}
     <dl><dt>Requisitos</dt><dd>18 anos ou mais, ensino médio completo, redes sociais ativas, presença nos meetings, gravação de vídeos</dd>
     <dt>CRECI</dt><dd>CRECI Definitivo (anuidade R$ 918 à vista ou 10x R$ 91,80) e curso TTI concluído</dd>
     <dt>Disponibilidade</dt><dd>20 dias no mês, turnos 9h às 14h ou 14h às 19h, mínimo 2 fins de semana no mês</dd><dt>Ferramentas</dt><dd>App Cury Corretor e Fórmula Cury</dd></dl></div>
-   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Melhor comissão do mercado + premiação por venda + premiação por metas</strong><p style="color:#C7D2E8">Exemplo: vendendo R$ 1 milhão no mês, a projeção é de <b style="color:#fff">R$ 19.000</b>.</p><a class="btn btn-gold" style="margin-top:18px" href="#entrevista" data-cat-pick="Corretor CRECI Definitivo">Quero entrar como Definitivo</a></div>
+   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Melhor comissão do mercado + premiação por venda + premiação por metas</strong><p style="color:#C7D2E8">Exemplo: vendendo R$ 1 milhão no mês, a projeção é de <b style="color:#fff">R$ 19.000</b>.</p></div>
   </div>
   <div class="cat" id="c4">
    <div class="card"><h3>Coordenador de Equipe</h3><p class="slog">Você lidera e ainda fecha</p>
     <p style="color:#C7D2E8;margin-bottom:16px">Atende clientes, aprova crédito e financiamento, negocia e fecha contratos com a diretoria e organiza as atividades da equipe.</p>
     <dl><dt>Requisitos</dt><dd>CRECI Definitivo, curso TTI concluído, gravação de vídeos, presença nos meetings</dd>
     <dt>Disponibilidade</dt><dd>20 dias no mês, turnos 9h às 14h ou 14h às 19h, mínimo 2 fins de semana no mês</dd><dt>Ferramentas</dt><dd>App Cury Corretor e Fórmula Cury</dd></dl></div>
-   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Melhor comissão do mercado + premiações por venda e metas</strong><p style="color:#C7D2E8">Exemplo: equipe vendendo R$ 3 milhões no mês, a projeção é de <b style="color:#fff">R$ 60.000</b>.</p><a class="btn btn-gold" style="margin-top:18px" href="#entrevista" data-cat-pick="Coordenador de Equipe">Quero ser Coordenador</a></div>
+   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Melhor comissão do mercado + premiações por venda e metas</strong><p style="color:#C7D2E8">Exemplo: equipe vendendo R$ 3 milhões no mês, a projeção é de <b style="color:#fff">R$ 60.000</b>.</p></div>
   </div>
   <div class="cat" id="c5">
    <div class="card"><h3>Gerente Cury Vendas</h3><p class="slog">Gestão por resultado. Operação em escala.</p>
     <p style="color:#C7D2E8;margin-bottom:16px">Aprova crédito e financiamento, fecha negociações de alto volume, organiza a equipe, faz a interlocução com todas as áreas e responde por resultado.</p>
     <dl><dt>Requisitos</dt><dd>CRECI Definitivo, curso TTI concluído, gravação de vídeos, presença nos meetings</dd>
     <dt>Disponibilidade</dt><dd>Conforme programação da operação</dd><dt>Perfil</dt><dd>Buscamos gerentes com produção acima de R$ 1.000.000 por mês</dd></dl></div>
-   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Comissão sobre a operação + premiações por venda e metas</strong><p style="color:#C7D2E8">Exemplo: equipe vendendo R$ 10 milhões no mês, a projeção é de <b style="color:#fff">R$ 70.000</b>.</p><a class="btn btn-gold" style="margin-top:18px" href="#entrevista" data-cat-pick="Gerente">Quero ser Gerente</a></div>
+   <div class="card ganho"><small class="tag" style="margin:0">Como você ganha</small><strong>Comissão sobre a operação + premiações por venda e metas</strong><p style="color:#C7D2E8">Exemplo: equipe vendendo R$ 10 milhões no mês, a projeção é de <b style="color:#fff">R$ 70.000</b>.</p></div>
   </div>
  </div>
 </section>
@@ -467,7 +478,6 @@ footer a{color:#9FB0CF}
    <div class="reveal">
     <div class="res" id="res"></div>
     <p class="aviso">Projeção de comissão com base na tabela da Cury Vendas. Não é salário nem garantia de ganho: o resultado depende das suas vendas. Premiações por metas não estão somadas.</p>
-    <a class="btn btn-gold" style="margin-top:16px;width:100%" href="#entrevista" data-ev="cta_simulador">Quero esse resultado: agendar entrevista</a>
    </div>
   </div>
   <details class="tab reveal">
@@ -595,12 +605,10 @@ footer a{color:#9FB0CF}
    </div>
    <div class="card pess reveal">
     <img src="img/aritan.webp" alt="Aritan, gerente responsável pelo seu processo seletivo" loading="lazy" style="object-fit:contain;background:linear-gradient(180deg,#0E2350,#06122B)">
-    <div><h3>Aritan Nakia</h3><p class="cargo">Gerente de Negócios · seu contato no processo seletivo</p>
+    <div><h3>Aritan Nakia</h3><p class="cargo">Gerente de Negócios · conduz o seu processo seletivo</p>
      <p>Mais de 15 anos no mercado imobiliário de Niterói e Rio de Janeiro. Conduz o seu processo seletivo e acompanha você nos primeiros passos até a primeira venda.</p>
      <p>Criador do canal "Café Imobiliário com Aritan", onde ensina famílias a sair do aluguel.</p>
-     <a class="btn btn-wpp" style="margin-top:8px" href="#" data-wpp="Olá Aritan! Vi a página da Cury Vendas e quero saber mais sobre a vaga de corretor." data-ev="wpp_aritan">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.6L2 22l4.5-1.2A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.7.7.7-2.6-.2-.3A9 9 0 1 1 12 20.5Zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.9 1.1-.3.2-.6.1a7.4 7.4 0 0 1-3.7-3.2c-.3-.5.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.9-2c-.2-.5-.5-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>
-      Falar com o Aritan</a></div>
+</div>
    </div>
   </div>
  </div>
@@ -633,65 +641,7 @@ footer a{color:#9FB0CF}
    <details><summary>Quais são os horários?</summary><p>Turnos de 9h às 14h ou de 14h às 19h, de segunda a domingo, em 20 plantões por mês (mínimo de 15), com pelo menos 2 fins de semana no mês.</p></details>
    <details><summary>Vou ter clientes ou preciso buscar sozinho?</summary><p>A Cury faz o maior investimento em leads patrocinados do mercado, distribui leads pelo CRM, recebe clientes orgânicos nos stands e ainda coloca anúncios para o corretor com gestor de tráfego da casa.</p></details>
    <details><summary>Onde vou trabalhar?</summary><p>Na sede, lojas e stands do Rio de Janeiro e Niterói: Centro, Porto Maravilha, Niterói, Barra Olímpica, Irajá, São Cristóvão, Bonsucesso, Piedade e Engenho Novo. Você escolhe o ponto mais estratégico para você.</p></details>
-   <details><summary>Como funciona o processo seletivo?</summary><p>Você preenche o cadastro, recebe contato pelo WhatsApp e agenda uma entrevista com análise de perfil. Se aprovado, já entra na trilha de treinamento.</p></details>
-  </div>
- </div>
-</section>
-
-<!-- FORM -->
-<section class="form" id="entrevista">
- <div class="wrap">
-  <div class="reveal">
-   <span class="tag">Processo seletivo com análise de perfil</span>
-   <h2>Agende sua <span class="gold">entrevista</span> em 1 minuto</h2>
-   <p class="lead">As turmas de treinamento têm vagas limitadas. Preencha agora e garanta seu horário.</p>
-   <ol class="passos">
-    <li><b>Cadastro rápido</b><br>Leva menos de 1 minuto.</li>
-    <li><b>Contato no WhatsApp</b><br>Confirmamos o melhor dia e horário para você.</li>
-    <li><b>Entrevista com análise de perfil</b><br>Na sede ou no stand mais perto de você.</li>
-    <li><b>Treinamento Fórmula Cury</b><br>E a sua primeira venda.</li>
-   </ol>
-  </div>
-  <div class="reveal">
-   <form class="card" id="f" novalidate>
-    <div id="campos">
-     <p style="display:none"><label>Não preencha: <input name="bot-field"></label></p>
-     <div class="fld"><label for="nome">Nome completo *</label><input id="nome" name="nome" autocomplete="name" required placeholder="Seu nome"></div>
-     <div class="row2">
-      <div class="fld"><label for="whatsapp">WhatsApp *</label><input id="whatsapp" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="(21) 90000-0000"></div>
-      <div class="fld"><label for="idade">Idade *</label><input id="idade" name="idade" type="number" inputmode="numeric" min="18" max="80" required placeholder="Ex.: 28"></div>
-     </div>
-     <div class="fld"><label>Você tem CRECI? *</label><div class="opts">
-      <label><input type="radio" name="creci" value="Não tenho" required><span>Não tenho</span></label>
-      <label><input type="radio" name="creci" value="CRECI Estágio"><span>Estágio</span></label>
-      <label><input type="radio" name="creci" value="CRECI Definitivo"><span>Definitivo</span></label></div></div>
-     <div class="fld"><label>Experiência com vendas *</label><div class="opts">
-      <label><input type="radio" name="experiencia" value="Nenhuma" required><span>Nenhuma</span></label>
-      <label><input type="radio" name="experiencia" value="Até 1 ano"><span>Até 1 ano</span></label>
-      <label><input type="radio" name="experiencia" value="1 a 3 anos"><span>1 a 3 anos</span></label>
-      <label><input type="radio" name="experiencia" value="Mais de 3 anos"><span>+3 anos</span></label></div></div>
-     <div class="row2">
-      <div class="fld"><label for="regiao">Onde prefere atuar? *</label><select id="regiao" name="regiao" required>
-       <option value="">Selecione</option><option>Niterói</option><option>Centro e Porto Maravilha</option><option>Barra Olímpica</option><option>Zona Norte</option><option>Tanto faz</option></select></div>
-      <div class="fld"><label for="turno">Turno *</label><select id="turno" name="turno" required>
-       <option value="">Selecione</option><option>Manhã (9h às 14h)</option><option>Tarde (14h às 19h)</option><option>Qualquer um</option></select></div>
-     </div>
-     <div class="fld"><label>Quando pode começar? *</label><div class="opts">
-      <label><input type="radio" name="inicio" value="Imediatamente" required><span>Imediatamente</span></label>
-      <label><input type="radio" name="inicio" value="Em até 30 dias"><span>Em até 30 dias</span></label>
-      <label><input type="radio" name="inicio" value="Só quero conhecer"><span>Só quero conhecer</span></label></div></div>
-     <p class="consent">Ao enviar, você concorda em receber contato pelo WhatsApp sobre o processo seletivo, conforme a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
-     <button class="btn btn-gold" type="submit" id="enviar">Quero agendar minha entrevista</button>
-     <div class="err" id="err" role="alert"></div>
-    </div>
-    <div class="ok" id="ok">
-     <div style="font-size:46px">🎉</div>
-     <h3>Cadastro recebido, <span id="okNome"></span>!</h3>
-     <p>Agora é só confirmar no WhatsApp para garantir o seu horário de entrevista.</p>
-     <a class="btn btn-wpp" id="okWpp" href="#" target="_blank" rel="noopener" data-ev="wpp_pos_cadastro">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.6L2 22l4.5-1.2A11 11 0 1 0 20.5 3.5Z"/></svg>Confirmar no WhatsApp</a>
-    </div>
-   </form>
+   <details><summary>Como funciona o processo seletivo?</summary><p>Depois desta apresentação vem a entrevista com análise de perfil, onde definimos a sua categoria de entrada. Se aprovado, você já entra na trilha de treinamento Fórmula Cury.</p></details>
   </div>
  </div>
 </section>
@@ -700,25 +650,30 @@ footer a{color:#9FB0CF}
  <div class="wrap">
   <img class="logo" src="img/logo-cury-vendas.png" alt="Cury Vendas" loading="lazy">
   <h2>Grandes marcas formam grandes profissionais.<br><span class="gold">Entre no time Cury Vendas.</span></h2>
-  <p class="lead" style="margin:10px auto 26px">Modelo de negócio eficiente. Operação estruturada. Crescimento consistente.</p>
-  <div class="ctas" style="justify-content:center">
-   <a class="btn btn-gold" href="#entrevista" data-ev="cta_final">Agendar minha entrevista</a>
-   <a class="btn btn-wpp" href="#" data-wpp="Olá Aritan! Quero fazer parte da Cury Vendas. Como funciona a entrevista?" data-ev="wpp_final">Falar no WhatsApp</a>
+  <p class="lead" style="margin:10px auto 30px">Modelo de negócio eficiente. Operação estruturada. Crescimento consistente. Estes são os próximos passos depois desta apresentação:</p>
+  <div class="passos-final">
+   <div class="card"><b>1</b><h3>Entrevista com análise de perfil</h3><p>Conversamos sobre o seu momento e definimos a sua categoria de entrada.</p></div>
+   <div class="card"><b>2</b><h3>Matrícula no TTI e CRECI</h3><p>Orientamos cada documento: curso TTI, CRECI Estágio ou Definitivo.</p></div>
+   <div class="card"><b>3</b><h3>Fórmula Cury</h3><p>Treinamento de produtos, sistema e atendimento antes de ir para o plantão.</p></div>
+   <div class="card"><b>4</b><h3>Primeiro plantão</h3><p>Escolha do ponto de venda, escala e a sua primeira venda.</p></div>
   </div>
+  <p style="margin-top:30px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">FORÇA, OUSADIA E DETERMINAÇÃO</p>
  </div>
+<div class="rod">
+ Cury Vendas · Superintendência Renato Vieira · Processo seletivo conduzido por Aritan Nakia (Niterói e Rio de Janeiro)<br>
+ Valores de ganho são projeções de comissão e não representam garantia de renda. <a href="privacidade.html">Política de Privacidade</a>
+</div>
 </section>
 </main>
 
-<footer>
- Cury Vendas · Superintendência Renato Vieira · Processo seletivo conduzido por Aritan Nakia (Niterói e Rio de Janeiro)<br>
- Valores de ganho são projeções de comissão e não representam garantia de renda. <a href="privacidade.html">Política de Privacidade</a>
-</footer>
 
-<div class="bar" id="bar">
- <a class="btn btn-gold" href="#entrevista" data-ev="cta_barra">Agendar entrevista</a>
- <a class="btn btn-wpp" href="#" data-wpp="Olá Aritan! Vi a página da Cury Vendas e quero saber mais sobre a vaga." data-ev="wpp_barra" aria-label="WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.2 17.6L2 22l4.5-1.2A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.7.7.7-2.6-.2-.3A9 9 0 1 1 12 20.5Z"/></svg></a>
-</div>
+
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+<nav class="nav" aria-label="Navegação da apresentação">
+ <button class="nb" id="prev" aria-label="Página anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M11 18l-6-6 6-6"/></svg><span>Voltar</span></button>
+ <div class="dots" id="dots"></div>
+ <button class="nb nb-go" id="next" aria-label="Próxima página"><span>Avançar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</nav>
 
 <script>
 (function(){
@@ -733,12 +688,6 @@ footer a{color:#9FB0CF}
  document.addEventListener('click',function(e){var a=e.target.closest('[data-ev]');if(!a)return;var n=a.dataset.ev;
   if(n.indexOf('wpp')===0){ev('clique_whatsapp',{local:n});px('CliqueWhatsappEntrevista',{local:n})}else ev('clique_cta',{local:n})});
 
- // topo e barra
- var top=document.getElementById('top'),bar=document.getElementById('bar'),form=document.getElementById('entrevista');
- function sc(){var y=scrollY;top.classList.toggle('solid',y>30);
-  var fr=form.getBoundingClientRect();bar.classList.toggle('on',y>500&&!(fr.top<innerHeight&&fr.bottom>0))}
- addEventListener('scroll',sc,{passive:true});sc();
-
  // revelar
  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12}):null;
  document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('on')});
@@ -747,8 +696,6 @@ footer a{color:#9FB0CF}
  var tabs=document.querySelectorAll('.tabs button');
  tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.classList.toggle('on',x===b)});
   document.querySelectorAll('.cat').forEach(function(c){c.classList.toggle('on',c.id===b.dataset.cat)});ev('ver_categoria',{categoria:b.textContent})})});
- var catPick='';
- document.querySelectorAll('[data-cat-pick]').forEach(function(a){a.addEventListener('click',function(){catPick=a.dataset.catPick;ev('escolheu_categoria',{categoria:catPick})})});
 
  // simulador (tabela oficial Cury Vendas)
  var V=[250e3,4e5,7e5,1e6,2e6,3e6,5e6,7e6,1e7];
@@ -779,31 +726,25 @@ footer a{color:#9FB0CF}
   tb+='<tr><td>'+vtxt(v)+' em vendas</td><td>Não pode vender</td><td>'+c(l.est)+'</td><td>'+(v<2e6?brl(l.def.n):l.def.t)+'</td><td>'+(v<5e6?brl(l.coo.n):l.coo.t)+'</td><td>'+c(l.ger)+'</td></tr>'});
  document.getElementById('tbody').innerHTML=tb;
 
- // formulário
- var f=document.getElementById('f'),err=document.getElementById('err'),btn=document.getElementById('enviar'),ini=false;
- var tel=document.getElementById('whatsapp');
- tel.addEventListener('input',function(){var d=tel.value.replace(/\D/g,'').slice(0,11),o=d;
-  if(d.length>2)o='('+d.slice(0,2)+') '+d.slice(2);if(d.length>7)o='('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7);tel.value=o});
- f.addEventListener('focusin',function(){if(!ini){ini=true;ev('inicio_entrevista');px('InicioEntrevista')}});
- function sugerida(d){if(d.creci==='CRECI Definitivo')return d.experiencia==='Mais de 3 anos'?'Corretor Definitivo ou liderança':'Corretor CRECI Definitivo';
-  if(d.creci==='CRECI Estágio')return 'Corretor Estagiário';return d.experiencia==='Nenhuma'?'Start':'Corretor Estagiário'}
- f.addEventListener('submit',function(e){e.preventDefault();err.textContent='';
-  var fd=new FormData(f),d={};fd.forEach(function(v,k){d[k]=String(v).trim()});
-  if(d['bot-field'])return;
-  if(d.nome.split(/\s+/).length<2){err.textContent='Digite seu nome completo.';return}
-  if(d.whatsapp.replace(/\D/g,'').length<10){err.textContent='Digite um WhatsApp válido com DDD.';return}
-  var id=+d.idade;if(!id||id<18){err.textContent='A vaga é para maiores de 18 anos.';return}
-  if(!d.creci||!d.experiencia||!d.regiao||!d.turno||!d.inicio){err.textContent='Responda todas as perguntas para agendar.';return}
-  d.categoria_sugerida=catPick||sugerida(d);d.origem='entrevista '+(utm||'direto');
-  btn.disabled=true;btn.textContent='Enviando...';
-  var body=new URLSearchParams(Object.assign({'form-name':'entrevista'},d)).toString();
-  var msg='Olá Aritan! Acabei de me cadastrar para a entrevista na Cury Vendas.\n\nNome: '+d.nome+'\nIdade: '+d.idade+'\nCRECI: '+d.creci+'\nExperiência: '+d.experiencia+'\nRegião: '+d.regiao+'\nTurno: '+d.turno+'\nInício: '+d.inicio+'\nCategoria: '+d.categoria_sugerida;
-  function fim(){document.getElementById('campos').style.display='none';document.getElementById('ok').style.display='block';
-   document.getElementById('okNome').textContent=d.nome.split(' ')[0];document.getElementById('okWpp').href=wppUrl(msg);
-   ev('candidatura_entrevista',{categoria:d.categoria_sugerida,creci:d.creci});px('CandidaturaEntrevista',{categoria:d.categoria_sugerida});
-   f.scrollIntoView({behavior:'smooth',block:'center'})}
-  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(fim,fim);
- });
+
+ // apresentação: páginas
+ var S=[].slice.call(document.querySelectorAll('main > section')),cur=0,dots=document.getElementById('dots'),
+     prev=document.getElementById('prev'),next=document.getElementById('next'),cont=document.getElementById('cont'),prog=document.getElementById('prog');
+ S.forEach(function(x,k){x.classList.add('slide');var d=document.createElement('button');d.setAttribute('aria-label','Ir para a página '+(k+1));d.onclick=function(){go(k)};dots.appendChild(d)});
+ function go(k,silent){k=Math.max(0,Math.min(S.length-1,k));S[cur].classList.remove('act');cur=k;var el=S[k];el.classList.add('act');el.scrollTop=0;
+  el.querySelectorAll('.reveal').forEach(function(r){r.classList.add('on')});
+  [].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===k)});
+  prev.disabled=k===0;next.disabled=k===S.length-1;next.querySelector('span').textContent=k===S.length-1?'Fim':'Avançar';
+  cont.textContent=(k+1)+' / '+S.length;prog.style.width=((k+1)/S.length*100)+'%';
+  if(history.replaceState)history.replaceState(null,'','#p'+(k+1));
+  if(!silent)ev('pagina_apresentacao',{pagina:k+1})}
+ prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+ document.addEventListener('keydown',function(e){if(e.target.matches('input,select,textarea'))return;
+  if(e.key==='ArrowRight'||e.key==='PageDown'){go(cur+1);e.preventDefault()}if(e.key==='ArrowLeft'||e.key==='PageUp'){go(cur-1);e.preventDefault()}});
+ var tx=0,ty=0;document.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+ document.addEventListener('touchend',function(e){if(e.target.closest('input[type=range],.tbl'))return;var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;
+  if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.5)go(cur+(dx<0?1:-1))},{passive:true});
+ var h=+(location.hash.match(/^#p(\d+)$/)||[])[1];go(h?h-1:0,true);
 })();
 </script>
 </body>

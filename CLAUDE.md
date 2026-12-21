@@ -9,13 +9,15 @@ Antes de alterar ou publicar: atualizar a nota do Obsidian e a memória. Depois:
 Executar no MacBook Air (notebook só se o Aritan pedir).
 
 ## O que é
-Página de apresentação de alta conversão para contratar corretores para a Cury Vendas
-(superintendência Renato Vieira), com o Aritan como contato do processo seletivo.
+APRESENTAÇÃO da proposta para quem JÁ SE INSCREVEU (decisão do Aritan, 21/12/2026 16h12):
+sem formulário, sem link ou botão de inscrição. Funciona como slides: 14 páginas, botões Voltar e Avançar,
+bolinhas, contador "1 / 14", barra de progresso, setas do teclado e deslizar no celular. Link direto: `#p7` abre a página 7.
+Cury Vendas (superintendência Renato Vieira), processo seletivo conduzido pelo Aritan.
 Criada em 21/12/2026 a partir do book "Apresentação Cury Vendas" (PDF, 23 páginas) e da
 apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/` (flyer simples).
 
 ## Estrutura da página (index.html, arquivo único)
-1. Hero: R$ 4.500 a mais de R$ 20.000/mês, foto do Time Renato Vieira, cards flutuantes (+300 corretores, PIX R$ 5.225).
+1. Capa: R$ 4.500 a mais de R$ 20.000/mês, foto `img/showroom-atendimento.webp` (corretores atendendo no showroom, enviada em 21/12), cards flutuantes (+300 corretores, PIX R$ 5.225).
 2. Números: R$ 2,5 bi lançamentos, 7.200 aptos 2026, R$ 2,7 bi projeção, +60 anos/120 mil unidades.
 3. Dor (salário com teto, corretor sozinho, carreira sem rumo).
 4. Por que Cury (produto, stands, sede, ADEMI 2025, CAIXA).
@@ -26,19 +28,16 @@ apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/`
 8. Estrutura (autônomo, comercial, Fórmula Cury, App Cury Corretor + Astro IA, studio, filmmaker com drone, gestor de tráfego grátis).
 9. Premiações e reconhecimento + galeria.
 10. Pontos de venda (6 com foto + 4 em cartão).
-11. Liderança: Renato Vieira + Aritan (botão WhatsApp).
-12. Para quem é / não é. 13. FAQ (7 objeções). 14. Formulário. 15. CTA final. Barra fixa no celular.
+11. Liderança: Renato Vieira + Aritan (sem botão).
+12. Para quem é / não é. 13. FAQ (7 objeções). 14. Próximos passos (entrevista, TTI/CRECI, Fórmula Cury, primeiro plantão).
 
-## Formulário (Netlify Forms, form "entrevista")
-Campos: nome, whatsapp, idade (18+), creci (Não tenho/Estágio/Definitivo), experiencia, regiao, turno, inicio,
-categoria_sugerida (calculada ou escolhida no botão da aba), origem (UTMs).
-POST urlencoded para `/`. Depois do envio (mesmo se o POST falhar) mostra botão de WhatsApp com a ficha preenchida
-para (21) 95943-4519. Notificação por e-mail: configurar no Netlify para imoveisjornada@gmail.com.
-REGRA: candidato NÃO é lead. Não vai para LEADS/ACOMPANHAMENTO nem planilha. Não mexer no Apps Script LEADS.
+## Formulário
+REMOVIDO em 21/12/2026 (a página é só apresentação). Versão com formulário Netlify "entrevista" fica no commit 600fb3e.
+Candidato não é lead: nada vai para LEADS/ACOMPANHAMENTO nem planilha.
 
 ## Mensuração
-- GA4 `G-2GEJSERC6B`: inicio_entrevista, candidatura_entrevista, simulador_uso, ver_categoria, escolheu_categoria, clique_cta, clique_whatsapp.
-- Meta Pixel `1902592370422998`: PageView + custom InicioEntrevista, SimuladorEntrevista, CandidaturaEntrevista, CliqueWhatsappEntrevista (NÃO usa Lead).
+- GA4 `G-2GEJSERC6B`: pagina_apresentacao (número da página), simulador_uso, ver_categoria.
+- Meta Pixel `1902592370422998`: PageView + custom SimuladorEntrevista (NÃO usa Lead).
 
 ## Arquivos
 - `img/`: fotos extraídas do book (webp), `logo-cury-vendas.png` (branco transparente), `aritan.webp` (da pasta vaga).
