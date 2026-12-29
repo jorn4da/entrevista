@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Apresentação Cury Vendas</title>
-<meta name="description" content="Ganhe de R$ 4.675 a mais de R$ 20.000 por mês vendendo imóveis na maior operação imobiliária do Rio de Janeiro. Treinamento, leads, estrutura e plano de carreira.">
+<meta name="description" content="Apresentação da proposta para Corretor de Imóveis Cury Vendas, online ou presencial: a profissão, a empresa, as ferramentas e o poder de ganho.">
 <meta name="theme-color" content="#040A18">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vaga aberta: Corretor de Imóveis Cury Vendas (Rio e Niterói)">
@@ -70,9 +70,17 @@ h3{font-size:20px;font-weight:700}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:rgba(59,209,127,.1);border:1px solid rgba(59,209,127,.35);color:#9BF0C1;padding:7px 14px;border-radius:999px;margin-bottom:20px}
 .pill i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(59,209,127,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(59,209,127,0)}100%{box-shadow:0 0 0 0 rgba(59,209,127,0)}}
-.hero h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.01em}
-.hero p.sub{color:#C7D2E8;font-size:clamp(16px,1.7vw,19px);margin:20px 0 28px;max-width:560px}
+.hero h1{font-size:clamp(30px,3.6vw,48px);letter-spacing:-.01em}
+.hero p.sub{color:#C7D2E8;font-size:clamp(15px,1.5vw,18px);margin:16px 0 4px;max-width:560px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.roteiro{margin-top:26px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:20px 22px;max-width:560px}
+.roteiro small{display:block;color:var(--gold2);text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:600;margin-bottom:12px}
+.roteiro ol{list-style:none;counter-reset:r;display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.roteiro li{counter-increment:r;position:relative;padding-left:44px;min-height:34px}
+.roteiro li:before{content:counter(r);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#E5C68B,#B98F4E);color:#1A1205;font-weight:800;font-size:14px}
+.roteiro b{display:block;color:#fff;font-size:15px}
+.roteiro span{display:block;color:var(--mut);font-size:12.5px;line-height:1.4}
+@media (max-width:560px){.roteiro ol{grid-template-columns:1fr}}
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--mut);font-size:13.5px}
 .trust span{display:flex;align-items:center;gap:7px}
 .trust b{color:var(--gold2)}
@@ -322,7 +330,7 @@ main>section.slide>.wrap{flex:none}
  .passos-final{grid-template-columns:1fr 1fr}
  .nb span{display:none}
  .nb{padding:14px 18px}
- .dots{gap:5px}.dots button{width:7px;height:7px}.dots button.on{width:16px}
+ .dots{gap:4px;flex-wrap:nowrap}.dots button{width:6px;height:6px}.dots button.on{width:14px}
 }
 @media (max-width:560px){
  .est .grid,.free,.mini{grid-template-columns:1fr}
@@ -354,18 +362,21 @@ main>section.slide>.wrap{flex:none}
 <section class="hero">
  <div class="wrap">
   <div>
-   <span class="pill"><i></i> Apresentação da proposta · Rio de Janeiro e Niterói</span>
-   <h1>Ganhe de <span class="gold">R$ 4.675 a mais de R$ 20.000</span> por mês vendendo imóveis na maior operação imobiliária do Rio.</h1>
-   <p class="sub">A empresa que mais lança e mais vende imóveis no RJ está montando o time de 2026. Você entra com treinamento, leads, stands de alto fluxo e um plano de carreira que vai até Gerente.</p>
-   <div class="trust">
-    <span>🏆 <b>Empresa do Ano 2025</b> ADEMI RJ</span>
-    <span>🏦 Parceria <b>CAIXA</b> em todos os empreendimentos</span>
-    <span>🎓 Sem experiência? <b>Nós treinamos</b></span>
+   <span class="pill"><i></i> Apresentação da proposta · Online ou presencial</span>
+   <h1>Seja bem-vindo à sua <span class="gold">apresentação de proposta</span> para Corretor de Imóveis Cury.</h1>
+   <p class="sub">Este encontro, online ou presencial, é para você conhecer de perto a oportunidade antes de tomar qualquer decisão. Com calma, com transparência e com espaço para todas as suas perguntas.</p>
+   <div class="roteiro">
+    <small>O que vamos ver hoje</small>
+    <ol>
+     <li><b>A profissão</b><span>O que faz um corretor de imóveis</span></li>
+     <li><b>A empresa</b><span>Quem é a Cury e onde atuamos</span></li>
+     <li><b>As ferramentas</b><span>Tecnologia, estrutura e rotina</span></li>
+     <li><b>O poder de ganho</b><span>Comissão, premiações e carreira</span></li>
+    </ol>
    </div>
   </div>
   <div class="hero-img">
    <img src="img/showroom-atendimento.webp" alt="Corretores Cury Vendas atendendo clientes no showroom do Porto Maravilha" width="1600" height="900" fetchpriority="high">
-   <div class="float f1"><div class="pix"><span>PIX</span><div><small>Comissão recebida · agora</small><strong>R$ 5.225,00</strong></div></div></div>
   </div>
  </div>
 </section>

@@ -18,7 +18,7 @@ apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/`
 
 ## Estrutura da página (index.html, arquivo único)
 Ordem de apresentação de proposta (29/12/2026, modelo do PDF "Contratação" do Canva): eu, empresa, tecnologia, onde, horário, categorias, carreira, comissão.
-1. Capa: R$ 4.675 a mais de R$ 20.000/mês, foto `img/showroom-atendimento.webp`, card PIX R$ 5.225.
+1. Capa (29/12): motivo do encontro, online ou presencial, SEM falar de ganhos; roteiro "O que vamos ver hoje": a profissão, a empresa, as ferramentas, o poder de ganho. Foto `img/showroom-atendimento.webp`. (Saíram "Ganhe de R$ 4.675..." e o card PIX.)
 2. Objetivo: "Formar corretores qualificados" (fundo `img/ctr-objetivo.webp`).
 3. Quem vai te apresentar esta proposta: Aritan (texto dele de 21/12, +15 anos, Direcional/Realiza/Via Sul/MP/CURY).
 4. Sobre a Cury: +60 anos, +120 mil unidades, capital aberto na Bolsa + Missão (`img/ctr-sobre.webp`).
