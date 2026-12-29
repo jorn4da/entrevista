@@ -10,26 +10,32 @@ Executar no MacBook Air (notebook só se o Aritan pedir).
 
 ## O que é
 APRESENTAÇÃO da proposta para quem JÁ SE INSCREVEU (decisão do Aritan, 21/12/2026 16h12):
-sem formulário, sem link ou botão de inscrição. Funciona como slides: 14 páginas, botões Voltar e Avançar,
+sem formulário, sem link ou botão de inscrição. Funciona como slides: 18 páginas (desde 29/12), botões Voltar e Avançar,
 bolinhas, contador "1 / 14", barra de progresso, setas do teclado e deslizar no celular. Link direto: `#p7` abre a página 7.
 Cury Vendas, processo seletivo conduzido pelo Aritan. Título da aba: "Apresentação Cury Vendas" (21/12).
 Criada em 21/12/2026 a partir do book "Apresentação Cury Vendas" (PDF, 23 páginas) e da
 apresentação Canva "Contratação" (DAG7KWy-6xE). Diferente da página `vaga/` (flyer simples).
 
 ## Estrutura da página (index.html, arquivo único)
-1. Capa: R$ 4.675 a mais de R$ 20.000/mês, foto `img/showroom-atendimento.webp` (corretores atendendo no showroom, enviada em 21/12), card flutuante PIX R$ 5.225 (o de "+300 corretores" foi removido em 21/12).
-2. Números: R$ 2,5 bi lançamentos, 7.200 aptos 2026, R$ 2,7 bi projeção, +60 anos/120 mil unidades.
-3. Dor (salário com teto, corretor sozinho, carreira sem rumo).
-4. Por que Cury (produto com mapa `img/porto-maravilha-residenciais.webp` ampliável ao tocar, stands com foto do showroom, sede, ADEMI 2025, CAIXA).
-5. Plano de carreira (escada de 7 níveis) + "Sem experiência? Nós treinamos".
-6. Categorias em abas: Start, Estagiário, Definitivo, Coordenador, Gerente (requisitos, CRECI, investimento, horários).
-7. Simulador de ganhos por imóvel de R$ 275 mil (slider 1 a 36 imóveis, desde 21/12 16h47) + tabela completa. Taxas da tabela oficial:
-   Estagiário 1,7% (até R$ 700 mil), Definitivo 1,9%, Coordenador 2,0%, Gerente 0,7% (a partir de R$ 1 mi).
-8. Estrutura (autônomo, comercial, Fórmula Cury, App Cury Corretor + Astro IA, studio, filmmaker com drone, gestor de tráfego grátis).
-9. Premiações e reconhecimento + galeria.
-10. Pontos de venda (6 com foto + 3 em cartão; Stand Porto Imperial/São Cristóvão removido em 21/12, não existe mais).
-11. Quem conduz o processo seletivo: só o Aritan (texto dele de 21/12: Gerente de Negócios, +15 anos, Direcional/Realiza/Via Sul/MP/CURY). Card do superintendente Renato Vieira removido em 21/12.
-12. Para quem é / não é. 13. FAQ (7 objeções). 14. Próximos passos (entrevista, TTI/CRECI, Fórmula Cury, primeiro plantão).
+Ordem de apresentação de proposta (29/12/2026, modelo do PDF "Contratação" do Canva): eu, empresa, tecnologia, onde, horário, categorias, carreira, comissão.
+1. Capa: R$ 4.675 a mais de R$ 20.000/mês, foto `img/showroom-atendimento.webp`, card PIX R$ 5.225.
+2. Objetivo: "Formar corretores qualificados" (fundo `img/ctr-objetivo.webp`).
+3. Quem vai te apresentar esta proposta: Aritan (texto dele de 21/12, +15 anos, Direcional/Realiza/Via Sul/MP/CURY).
+4. Sobre a Cury: +60 anos, +120 mil unidades, capital aberto na Bolsa + Missão (`img/ctr-sobre.webp`).
+5. O que valorizamos: Tecnologia, Transparência, Realização (`img/ctr-missao.webp`, urso Cury).
+6. Por que Cury (mapa Porto Maravilha ampliável, foto showroom, sede, ADEMI 2025, CAIXA).
+7. Lançamentos e metas: +15 lançamentos Niterói e Rio (mapa `img/ctr-lancamentos.webp` ampliável), estoque 3 mil unidades / R$ 2 bi VGV, metas R$ 7 bi (2025) e R$ 10 bi (2026), 7 lançamentos no 2º semestre de 2026.
+8. Tecnologia: estrutura comercial, Fórmula Cury, App Cury Corretor (print real `img/ctr-app.webp`) + Astro IA, studio, filmmaker, gestor de tráfego.
+9. Pontos de venda (6 com foto + 3 em cartão; Porto Imperial removido em 21/12).
+10. Horário e rotina: 9h às 14h, 14h às 19h, seg a dom, 20 plantões (mín. 15), 2 fins de semana, meetings, lançamentos, corujões.
+11. Categorias em abas (Start, Estagiário, Definitivo, Coordenador, Gerente).
+12. Plano de carreira (escada de 7 níveis).
+13. Comissionamento: 1,9% sem desconto em nota, exemplo R$ 275 mil = R$ 5.225 + simulador (1 a 36 imóveis) + tabela. Taxas: Estagiário 1,7% (até R$ 700 mil), Definitivo 1,9%, Coordenador 2,0%, Gerente 0,7% (a partir de R$ 1 mi).
+14. Sonho realizado: premiações e reconhecimento + galeria.
+15. Para quem é / não é. 16. FAQ (7 objeções).
+17. "O sucesso está nas mãos de quem age agora" + próximos passos.
+18. Obrigado! + rodapé (Cury Vendas · Gerente de Negócios: Aritan).
+Removidos em 29/12: página "Dor" e página de números antigos (R$ 2,5 bi / 7.200 / R$ 2,7 bi). Backup da versão de 14 páginas: commit baf0a3b.
 
 ## Formulário
 REMOVIDO em 21/12/2026 (a página é só apresentação). Versão com formulário Netlify "entrevista" fica no commit 600fb3e.

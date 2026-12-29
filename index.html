@@ -269,6 +269,37 @@ main>section.slide>.wrap{flex:none}
 .zoom.on{display:flex}
 .zoom img{max-width:100%;max-height:100%;border-radius:12px;object-fit:contain}
 .zoom button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.1);color:#fff;font-size:22px;cursor:pointer}
+
+/* slides do modelo Contratação (29/12) */
+.cover{background:linear-gradient(90deg,rgba(4,10,24,.94) 0%,rgba(4,10,24,.78) 55%,rgba(4,10,24,.45) 100%),var(--bgimg) center/cover no-repeat}
+.cover h2.xl,h2.xl{font-size:clamp(40px,6.5vw,76px);margin-bottom:18px}
+.obrigado{background:linear-gradient(180deg,rgba(4,10,24,.82),rgba(4,10,24,.94)),var(--bgimg) center/cover no-repeat}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.ph-r{width:100%;border-radius:22px;border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.ph-r.tall{aspect-ratio:4/4.6}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}
+.kpis div{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:14px;text-align:center}
+.kpis strong{display:block;font-size:24px;font-weight:800}
+.kpis span{font-size:12.5px;color:var(--mut)}
+.missao{border-left:3px solid var(--gold);padding:4px 0 4px 16px}
+.missao small{color:var(--gold2);text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:600}
+.missao p{color:#fff;font-weight:600;margin-top:4px}
+.vlist{display:grid;gap:12px;margin-top:22px}
+.vlist .card{display:flex;gap:16px;align-items:flex-start;padding:18px}
+.vlist p{color:var(--mut);font-size:14.5px}
+.circ{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.circ .card{text-align:center;padding:22px 16px}
+.circ .wide{grid-column:span 2}
+.circ small{display:block;color:var(--gold2);text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-weight:600;margin-bottom:8px}
+.circ strong{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1}
+.circ span{display:block;color:var(--mut);font-size:13px;margin-bottom:8px}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.hgrid .card h3{margin:10px 0 6px}
+.hgrid .card p{color:var(--mut);font-size:14.5px}
+.hgrid .card p.big{font-size:30px;font-weight:800;color:#fff}
+.est .grid.g2{grid-template-columns:1fr 1fr}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:24px}.hgrid{grid-template-columns:1fr 1fr}.est .grid.g2{grid-template-columns:1fr}}
+@media (max-width:560px){.hgrid,.circ{grid-template-columns:1fr}.circ .wide{grid-column:auto}.kpis{grid-template-columns:1fr 1fr 1fr}.kpis strong{font-size:19px}}
 /* barra fixa celular */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(4,10,24,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line2);transform:translateY(110%);transition:transform .3s}
 .bar.on{transform:none}
@@ -339,29 +370,68 @@ main>section.slide>.wrap{flex:none}
  </div>
 </section>
 
-<!-- NÚMEROS -->
-<section class="nums">
- <div class="wrap grid">
-  <div class="card num reveal"><strong class="gold">R$ 2,5 bi</strong><span>em novos lançamentos</span></div>
-  <div class="card num reveal"><strong class="gold">7.200</strong><span>apartamentos comercializados (projeção 2026)</span></div>
-  <div class="card num reveal"><strong class="gold">R$ 2,7 bi</strong><span>em projeção de vendas para 2026</span></div>
-  <div class="card num reveal"><strong class="gold">+60 anos</strong><span>e mais de 120 mil unidades entregues</span></div>
+<!-- OBJETIVO -->
+<section class="cover" style="--bgimg:url(img/ctr-objetivo.webp)">
+ <div class="wrap reveal">
+  <span class="tag">Objetivo</span>
+  <h2 class="xl">Formar corretores <span class="gold">qualificados</span></h2>
+  <p class="lead">Esta apresentação mostra quem eu sou, quem é a Cury, a tecnologia que você vai usar, onde e quando vai trabalhar e como ganha. No fim, os próximos passos.</p>
  </div>
 </section>
 
-<!-- DOR -->
-<section class="dor">
+<!-- LIDERANÇA -->
+<section class="lid" style="background:var(--bg2)">
  <div class="wrap">
   <div class="center reveal">
-   <span class="tag">Seja sincero com você</span>
-   <h2>Seu esforço hoje vira <span class="gold">quanto</span> no fim do mês?</h2>
-   <p class="lead">Se você trabalha muito e o salário não sai do lugar, o problema não é você. É o modelo. Aqui o seu resultado define a sua renda.</p>
+   <span class="tag">Quem vai te apresentar esta proposta</span>
+   <h2>Transformar oportunidades em <span class="gold">carreiras</span></h2>
   </div>
-  <div class="grid">
-   <div class="card reveal"><div class="ico">📉</div><h3>Salário com teto</h3><p>Você pode dobrar o esforço que o contracheque continua igual. Na Cury Vendas não existe teto, existe plano.</p></div>
-   <div class="card reveal"><div class="ico">🧭</div><h3>Corretor sozinho</h3><p>Sem lead, sem produto forte e sem treinamento, o corretor desiste em poucos meses. Aqui você começa com suporte.</p></div>
-   <div class="card reveal"><div class="ico">⏳</div><h3>Carreira sem rumo</h3><p>Sem saber o próximo passo, ninguém cresce. Aqui existe uma escada clara de Estagiário até Diretor.</p></div>
+  <div class="card pess pess-solo reveal">
+   <img src="img/aritan.webp" alt="Aritan Nakia, Gerente de Negócios" loading="lazy" style="object-fit:contain;background:linear-gradient(180deg,#0E2350,#06122B)">
+   <div><h3>Aritan Nakia</h3><p class="cargo">Gerente de Negócios | Liderança Comercial | Desenvolvimento de Equipes</p>
+    <p>Profissional com mais de 15 anos de experiência no mercado imobiliário de Niterói e Rio de Janeiro, construindo uma trajetória marcada pela atuação comercial, gestão de negócios, desenvolvimento de equipes e formação de profissionais de alta performance.</p>
+    <p>Ao longo da minha carreira, tive experiências em empresas relevantes do setor imobiliário, como Direcional, Realiza, Via Sul, MP Construtora e CURY Construtora, ampliando minha experiência em vendas, lançamentos imobiliários, negociações, gestão comercial e relacionamento com clientes.</p>
+    <p>Minha atuação vai além da comercialização de imóveis. Acredito no desenvolvimento de pessoas, na formação de profissionais e na construção de carreiras sólidas no mercado imobiliário.</p>
+    <p>Atualmente, como Gerente de Negócios, conduzo processos seletivos, identifico novos talentos e acompanho os profissionais desde o primeiro contato com o mercado até seus primeiros resultados e sua primeira venda.</p>
+    <p class="proposito">Meu propósito é transformar oportunidades em carreiras, desenvolver talentos e construir equipes vencedoras.</p>
+    <div class="stats"><div><strong class="gold">+15 anos</strong>no mercado imobiliário</div><div><strong class="gold">5</strong>construtoras e incorporadoras</div><div><strong class="gold">Niterói e Rio</strong>área de atuação</div></div>
+    <div class="marcas"><span>Direcional</span><span>Realiza</span><span>Via Sul</span><span>MP Construtora</span><span>CURY Construtora</span></div>
+   </div>
   </div>
+ </div>
+</section>
+
+<!-- SOBRE A CURY -->
+<section class="sobre">
+ <div class="wrap split">
+  <div class="reveal"><img src="img/ctr-sobre.webp" alt="Equipe Cury conversando no escritório" loading="lazy" class="ph-r"></div>
+  <div class="reveal">
+   <span class="tag">Sobre a Cury</span>
+   <h2>Uma empresa familiar com <span class="gold">força de Bolsa</span></h2>
+   <p class="lead">A Construtora Cury é uma empresa familiar, com mais de 60 anos de experiência, mais de 120 mil unidades entregues e capital aberto na Bolsa.</p>
+   <div class="kpis">
+    <div><strong class="gold">+60</strong><span>anos de experiência</span></div>
+    <div><strong class="gold">+120 mil</strong><span>unidades entregues</span></div>
+    <div><strong class="gold">B3</strong><span>capital aberto na Bolsa</span></div>
+   </div>
+   <div class="missao"><small>Missão da nossa empresa</small><p>Realizar o sonho da casa própria, oferecendo empreendimentos modernos, acessíveis e com alto padrão de qualidade, por meio de processos eficientes, tecnologia e atendimento humano que transforma vidas.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- VALORES -->
+<section class="valores" style="background:var(--bg2)">
+ <div class="wrap split">
+  <div class="reveal">
+   <span class="tag">O que valorizamos</span>
+   <h2>Três valores que guiam <span class="gold">o nosso time</span></h2>
+   <div class="vlist">
+    <div class="card"><div class="ico">💡</div><div><h3>Tecnologia</h3><p>Acreditamos que a inovação é a chave para promover novos negócios: APP, IA, videomaker, estúdio de gravação, gestor de tráfego, investimento em anúncio e CRM.</p></div></div>
+    <div class="card"><div class="ico">🔍</div><div><h3>Transparência</h3><p>Somos abertos sobre o que e como fazemos. Queremos que as pessoas aprendam conosco.</p></div></div>
+    <div class="card"><div class="ico">🏡</div><div><h3>Realização</h3><p>Ajudamos pessoas a mudar de vida.</p></div></div>
+   </div>
+  </div>
+  <div class="reveal"><img src="img/ctr-missao.webp" alt="Família comemorando a entrega do imóvel com o urso Cury" loading="lazy" class="ph-r tall"></div>
  </div>
 </section>
 
@@ -383,28 +453,102 @@ main>section.slide>.wrap{flex:none}
  </div>
 </section>
 
-<!-- NÍVEL -->
-<section class="nivel">
+<!-- LANÇAMENTOS E NÚMEROS -->
+<section class="numeros">
  <div class="wrap">
-  <div class="reveal">
-   <span class="tag">Plano de carreira</span>
-   <h2>Você entra no nível que está e <span class="gold">cresce sem parar</span></h2>
-   <div class="niv3">
-    <div><span style="font-size:24px">🌱</span><p><b>Sem experiência?</b> <span>Nós treinamos.</span></p></div>
-    <div><span style="font-size:24px">🧱</span><p><b>Já atua no mercado?</b> <span>Nós estruturamos.</span></p></div>
-    <div><span style="font-size:24px">🚀</span><p><b>Já vende?</b> <span>Nós aceleramos.</span></p></div>
-   </div>
-   <p class="lead">Nós entregamos o Sistema de Treinamento <b style="color:#fff">Fórmula Cury</b>, plano de crescimento claro, ferramentas profissionais, investimento digital, leads qualificados e gestão comercial ativa. Você traz a <b style="color:var(--gold2)">mentalidade de crescimento</b>.</p>
-   <p style="margin-top:18px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">NOSSO LEMA: FORÇA, OUSADIA E DETERMINAÇÃO</p>
+  <div class="center reveal">
+   <span class="tag">Lançamentos e metas</span>
+   <h2>Mais de 15 lançamentos em <span class="gold">Niterói e Rio</span></h2>
   </div>
-  <div class="escada reveal" aria-label="Escada de carreira">
-   <div class="degrau"><i style="background:#8A3A2A;color:#fff">1</i><div>Estagiário<small>Primeira venda com supervisão</small></div></div>
-   <div class="degrau"><i style="background:#A2553C;color:#fff">2</i><div>Corretor CRECI Definitivo<small>Autonomia total para fechar negócio</small></div></div>
-   <div class="degrau"><i style="background:#6B7387;color:#fff">3</i><div>Coordenador de Equipe<small>Você lidera e ainda fecha</small></div></div>
-   <div class="degrau"><i style="background:#8E8E8E;color:#fff">4</i><div>Gerente de Vendas<small>Gestão por resultado</small></div></div>
-   <div class="degrau"><i style="background:#B8964E">5</i><div>Gerente Geral</div></div>
-   <div class="degrau"><i style="background:#D4AF5F">6</i><div>Superintendente</div></div>
-   <div class="degrau"><i style="background:#F0CF7A">7</i><div>Diretor</div></div>
+  <div class="split" style="margin-top:28px">
+   <div class="reveal"><img src="img/ctr-lancamentos.webp" alt="Mapa dos lançamentos Cury no Porto Maravilha" loading="lazy" class="ph-r" data-zoom style="cursor:zoom-in"><small style="display:block;color:var(--gold2);font-size:12px;margin-top:8px">🔍 Toque no mapa para ampliar</small></div>
+   <div class="circ reveal">
+    <div class="card"><small>Estoque atualizado</small><strong class="gold">3 mil</strong><span>unidades</span><strong class="gold">R$ 2 bi</strong><span>em VGV</span></div>
+    <div class="card"><small>Nossas metas</small><strong class="gold">R$ 7 bi</strong><span>ano 2025</span><strong class="gold">R$ 10 bi</strong><span>ano 2026</span></div>
+    <div class="card wide"><small>Lançamentos 2026</small><strong class="gold">7 lançamentos</strong><span>no 2º semestre</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ESTRUTURA -->
+<section class="est">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="tag">Tecnologia</span>
+   <h2>A inovação é a chave para <span class="gold">gerar novos negócios</span></h2>
+   <p class="lead">APP, IA, videomaker, estúdio de gravação, gestor de tráfego, investimento em anúncio e CRM. Você não começa sozinho: começa com suporte.</p>
+  </div>
+  <div class="grid g2">
+   <div class="card reveal"><h3>Estrutura comercial</h3><ul class="ck">
+    <li>Maior investimento em leads patrocinados do mercado</li>
+    <li>Investimentos turbinados: a equipe investe na campanha do corretor</li>
+    <li>Leads orgânicos: o cliente procura a Cury</li>
+    <li>Carteira de clientes qualificados</li>
+    <li>Eventos semanais: corujões nos stands com lanche ou almoço</li></ul></div>
+   <div class="card reveal"><h3>Fórmula Cury e ferramentas</h3><ul class="ck">
+    <li>Academia de Vendas Cury: aprenda, aplica, evolui</li>
+    <li>Treinamentos de produtos</li>
+    <li>Salesforce, o sistema de vendas nº 1 do mercado</li>
+    <li>CRM de gestão e distribuição de leads</li>
+    <li>Sistema de vendas com onboarding</li></ul></div>
+  </div>
+
+  <div class="card app reveal" style="margin-top:18px">
+   <img src="img/ctr-app.webp" alt="Tela inicial do App Cury Corretor" loading="lazy" data-zoom style="border-radius:18px;cursor:zoom-in;max-height:420px">
+   <div><span class="tag">Tecnologia</span><h3 style="font-size:26px">App Cury Corretor + Astro, a IA da Cury</h3>
+    <p style="color:#C7D2E8;margin:8px 0 6px">Tudo o que você precisa para vender e ganhar dinheiro na palma da mão. E o Astro, a inteligência artificial que sugere respostas nos atendimentos e envia materiais de venda.</p>
+    <ul class="ck" style="columns:2;column-gap:24px"><li>Check-in online e plantões</li><li>Agenda de atendimentos</li><li>Arquivos e Academia Cury</li><li>Leads orgânicos e bolsão virtual</li><li>Pagadoria de comissões</li><li>Financeiro simplificado</li></ul></div>
+  </div>
+
+  <div class="center reveal" style="margin-top:56px"><h3 style="font-size:clamp(22px,3vw,30px)">Estrutura de empreendedorismo <span class="gold">100% grátis</span> para o corretor</h3></div>
+  <div class="free">
+   <div class="ph reveal"><img src="img/filmmaker.webp" alt="Filmmaker gravando vídeo" loading="lazy"><div><b>Studio profissional de gravação</b>Você traz o roteiro, grava e recebe o vídeo editado em 3 dias úteis.</div></div>
+   <div class="ph reveal"><img class="blend" src="img/drone.webp" alt="Drone de filmagem" loading="lazy" style="object-fit:contain"><div><b>Filmmaker com drone</b>Vídeos externos para anúncios e redes sociais, editados em 3 dias úteis.</div></div>
+   <div class="ph reveal"><img src="img/dashboard.webp" alt="Painel de campanhas de anúncios" loading="lazy" style="object-fit:contain;background:#fff"><div><b>Gestor de tráfego</b>Seus anúncios no Facebook, Instagram, Google, YouTube e TikTok, sem custo de gestão para você.</div></div>
+  </div>
+ </div>
+</section>
+
+<!-- LOCAIS -->
+<section class="loc">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="tag">Sede, stands e lojas</span>
+   <h2>Escolha o melhor ponto para <span class="gold">trabalhar perto de casa</span></h2>
+   <p class="lead">Venda imóveis em todo o Rio de Janeiro e Niterói, com estacionamento gratuito na maioria dos pontos.</p>
+  </div>
+  <div class="grid">
+   <div class="ph reveal"><img src="img/showroom-niteroi.webp" alt="Showroom Cury Niterói" loading="lazy"><div><b>Showroom Niterói</b>Centro, ao lado das Barcas Rio-Niterói. 105 lugares, 2 decorados, estacionamento grátis.</div></div>
+   <div class="ph reveal"><img src="img/sede-centro.webp" alt="Sede Casa Cury no Centro" loading="lazy"><div><b>Sede Casa Cury</b>Rua da Quitanda, 86, Centro. Base administrativa, 150 posições, auditório e studio de gravação.</div></div>
+   <div class="ph reveal"><img src="img/showroom-porto.webp" alt="Showroom Porto Maravilha" loading="lazy"><div><b>Showroom Porto</b>Porto Maravilha, perto da Rodoviária. 300 lugares, 6 maquetes e 4 decorados.</div></div>
+   <div class="ph reveal"><img src="img/loja-rio-energy.webp" alt="Loja Rio Energy" loading="lazy"><div><b>Loja Rio Energy</b>Rua Equador, 441, Porto Maravilha. 100 lugares, VLT na porta.</div></div>
+   <div class="ph reveal"><img src="img/showroom-barra.webp" alt="Showroom Barra Olímpica" loading="lazy"><div><b>Showroom Barra Olímpica</b>Ao lado da Linha Amarela e do BRT. 100 lugares e 2 decorados.</div></div>
+   <div class="ph reveal"><img src="img/stand-iraja.webp" alt="Stand Irajá" loading="lazy"><div><b>Stand Irajá</b>Ao lado da Av. Brasil. 200 lugares, 2 maquetes e 2 decorados.</div></div>
+  </div>
+  <div class="mini reveal">
+   <div><b>Central Zona Norte</b>Bonsucesso, acesso Av. Brasil e Linha Amarela</div>
+   <div><b>Stand Piedade</b>A 400 m da estação Supervia</div>
+   <div><b>Engenho Novo e Riachuelo</b>A 500 m da estação Riachuelo</div>
+  </div>
+ </div>
+</section>
+
+<!-- HORÁRIO E ROTINA -->
+<section class="horario" style="background:var(--bg2)">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="tag">Horário e rotina</span>
+   <h2>Você organiza a sua agenda <span class="gold">dentro das escalas</span></h2>
+   <p class="lead">Atuação como autônomo, com turnos fixos e plantões nos pontos de venda.</p>
+  </div>
+  <div class="hgrid">
+   <div class="card reveal"><div class="ico">☀️</div><h3>Turno da manhã</h3><p class="big">9h às 14h</p></div>
+   <div class="card reveal"><div class="ico">🌇</div><h3>Turno da tarde</h3><p class="big">14h às 19h</p></div>
+   <div class="card reveal"><div class="ico">📅</div><h3>Segunda a domingo</h3><p>20 escalas ou plantões no mês, com presença mínima em 15 e pelo menos 2 fins de semana no mês.</p></div>
+   <div class="card reveal"><div class="ico">🎯</div><h3>Meetings e treinamentos</h3><p>1 meeting de vendas por mês e treinamentos gerenciais recorrentes.</p></div>
+   <div class="card reveal"><div class="ico">🚀</div><h3>Lançamentos</h3><p>1 novo lançamento todos os meses para você oferecer.</p></div>
+   <div class="card reveal"><div class="ico">🌙</div><h3>Eventos semanais</h3><p>Corujões nos stands com lanche ou almoço.</p></div>
   </div>
  </div>
 </section>
@@ -466,12 +610,39 @@ main>section.slide>.wrap{flex:none}
  </div>
 </section>
 
+<!-- NÍVEL -->
+<section class="nivel">
+ <div class="wrap">
+  <div class="reveal">
+   <span class="tag">Plano de carreira</span>
+   <h2>Você entra no nível que está e <span class="gold">cresce sem parar</span></h2>
+   <div class="niv3">
+    <div><span style="font-size:24px">🌱</span><p><b>Sem experiência?</b> <span>Nós treinamos.</span></p></div>
+    <div><span style="font-size:24px">🧱</span><p><b>Já atua no mercado?</b> <span>Nós estruturamos.</span></p></div>
+    <div><span style="font-size:24px">🚀</span><p><b>Já vende?</b> <span>Nós aceleramos.</span></p></div>
+   </div>
+   <p class="lead">Nós entregamos o Sistema de Treinamento <b style="color:#fff">Fórmula Cury</b>, plano de crescimento claro, ferramentas profissionais, investimento digital, leads qualificados e gestão comercial ativa. Você traz a <b style="color:var(--gold2)">mentalidade de crescimento</b>.</p>
+   <p style="margin-top:18px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">NOSSO LEMA: FORÇA, OUSADIA E DETERMINAÇÃO</p>
+  </div>
+  <div class="escada reveal" aria-label="Escada de carreira">
+   <div class="degrau"><i style="background:#8A3A2A;color:#fff">1</i><div>Estagiário<small>Primeira venda com supervisão</small></div></div>
+   <div class="degrau"><i style="background:#A2553C;color:#fff">2</i><div>Corretor CRECI Definitivo<small>Autonomia total para fechar negócio</small></div></div>
+   <div class="degrau"><i style="background:#6B7387;color:#fff">3</i><div>Coordenador de Equipe<small>Você lidera e ainda fecha</small></div></div>
+   <div class="degrau"><i style="background:#8E8E8E;color:#fff">4</i><div>Gerente de Vendas<small>Gestão por resultado</small></div></div>
+   <div class="degrau"><i style="background:#B8964E">5</i><div>Gerente Geral</div></div>
+   <div class="degrau"><i style="background:#D4AF5F">6</i><div>Superintendente</div></div>
+   <div class="degrau"><i style="background:#F0CF7A">7</i><div>Diretor</div></div>
+  </div>
+ </div>
+</section>
+
 <!-- SIMULADOR -->
 <section class="sim" id="ganhos">
  <div class="wrap">
   <div class="center reveal">
-   <span class="tag">Simulador de ganhos</span>
-   <h2>Seu esforço define <span class="gold">sua renda</span></h2>
+   <span class="tag">Comissionamento</span>
+   <h2><span class="gold">1,9% de comissão</span> sem desconto em nota</h2>
+   <p class="lead" style="margin-bottom:6px">Exemplo: unidade de VGV R$ 275 mil gera <b style="color:#fff">R$ 5.225,00</b> de ganho. Mais premiações: automóvel, MacBook, iPad, iPhone e dinheiro.</p>
    <p class="lead">Arraste e veja a projeção de comissão por mês e por ano em cada categoria, com os números oficiais da Cury Vendas.</p>
   </div>
   <div class="simbox">
@@ -498,54 +669,11 @@ main>section.slide>.wrap{flex:none}
  </div>
 </section>
 
-<!-- ESTRUTURA -->
-<section class="est">
- <div class="wrap">
-  <div class="center reveal">
-   <span class="tag">Infraestrutura Cury</span>
-   <h2>Você não começa sozinho. <span class="gold">Começa com suporte.</span></h2>
-  </div>
-  <div class="grid">
-   <div class="card reveal"><h3>Atuação como autônomo</h3><ul class="ck">
-    <li>20 escalas ou plantões no mês (presença mínima em 15)</li>
-    <li>Escalas de segunda a domingo: 9h às 14h ou 14h às 19h</li>
-    <li>1 meeting de vendas por mês e treinamentos gerenciais recorrentes</li>
-    <li>1 novo lançamento todos os meses</li></ul></div>
-   <div class="card reveal"><h3>Estrutura comercial</h3><ul class="ck">
-    <li>Maior investimento em leads patrocinados do mercado</li>
-    <li>Investimentos turbinados: a equipe investe na campanha do corretor</li>
-    <li>Leads orgânicos: o cliente procura a Cury</li>
-    <li>Carteira de clientes qualificados</li>
-    <li>Eventos semanais: corujões nos stands com lanche ou almoço</li></ul></div>
-   <div class="card reveal"><h3>Fórmula Cury e ferramentas</h3><ul class="ck">
-    <li>Academia de Vendas Cury: aprenda, aplica, evolui</li>
-    <li>Treinamentos de produtos</li>
-    <li>Salesforce, o sistema de vendas nº 1 do mercado</li>
-    <li>CRM de gestão e distribuição de leads</li>
-    <li>Sistema de vendas com onboarding</li></ul></div>
-  </div>
-
-  <div class="card app reveal" style="margin-top:18px">
-   <img class="blend" src="img/app-cury.webp" alt="App Cury Corretor no celular" loading="lazy">
-   <div><span class="tag">Tecnologia</span><h3 style="font-size:26px">App Cury Corretor + Astro, a IA da Cury</h3>
-    <p style="color:#C7D2E8;margin:8px 0 6px">Tudo o que você precisa para vender e ganhar dinheiro na palma da mão. E o Astro, a inteligência artificial que sugere respostas nos atendimentos e envia materiais de venda.</p>
-    <ul class="ck" style="columns:2;column-gap:24px"><li>Check-in online e plantões</li><li>Agenda de atendimentos</li><li>Arquivos e Academia Cury</li><li>Leads orgânicos e bolsão virtual</li><li>Pagadoria de comissões</li><li>Financeiro simplificado</li></ul></div>
-  </div>
-
-  <div class="center reveal" style="margin-top:56px"><h3 style="font-size:clamp(22px,3vw,30px)">Estrutura de empreendedorismo <span class="gold">100% grátis</span> para o corretor</h3></div>
-  <div class="free">
-   <div class="ph reveal"><img src="img/filmmaker.webp" alt="Filmmaker gravando vídeo" loading="lazy"><div><b>Studio profissional de gravação</b>Você traz o roteiro, grava e recebe o vídeo editado em 3 dias úteis.</div></div>
-   <div class="ph reveal"><img class="blend" src="img/drone.webp" alt="Drone de filmagem" loading="lazy" style="object-fit:contain"><div><b>Filmmaker com drone</b>Vídeos externos para anúncios e redes sociais, editados em 3 dias úteis.</div></div>
-   <div class="ph reveal"><img src="img/dashboard.webp" alt="Painel de campanhas de anúncios" loading="lazy" style="object-fit:contain;background:#fff"><div><b>Gestor de tráfego</b>Seus anúncios no Facebook, Instagram, Google, YouTube e TikTok, sem custo de gestão para você.</div></div>
-  </div>
- </div>
-</section>
-
 <!-- PREMIAÇÕES -->
 <section class="prem" style="background:var(--bg2)">
  <div class="wrap">
   <div class="center reveal">
-   <span class="tag">Cultura ativa de performance</span>
+   <span class="tag">Sonho realizado</span>
    <h2>Aqui existe liderança. Existe <span class="gold">reconhecimento.</span></h2>
    <p class="lead">Eventos, premiações e bonificações o ano inteiro. A Cury é muito mais que uma empresa.</p>
   </div>
@@ -566,52 +694,6 @@ main>section.slide>.wrap{flex:none}
    <img src="img/premio-bike.webp" alt="Corretor premiado com bike elétrica" loading="lazy">
    <img src="img/time-ademi.webp" alt="Time recebendo o Prêmio ADEMI" loading="lazy">
    <img src="img/trofeu.webp" alt="Troféu ADEMI" loading="lazy">
-  </div>
- </div>
-</section>
-
-<!-- LOCAIS -->
-<section class="loc">
- <div class="wrap">
-  <div class="center reveal">
-   <span class="tag">Sede, stands e lojas</span>
-   <h2>Escolha o melhor ponto para <span class="gold">trabalhar perto de casa</span></h2>
-   <p class="lead">Venda imóveis em todo o Rio de Janeiro e Niterói, com estacionamento gratuito na maioria dos pontos.</p>
-  </div>
-  <div class="grid">
-   <div class="ph reveal"><img src="img/showroom-niteroi.webp" alt="Showroom Cury Niterói" loading="lazy"><div><b>Showroom Niterói</b>Centro, ao lado das Barcas Rio-Niterói. 105 lugares, 2 decorados, estacionamento grátis.</div></div>
-   <div class="ph reveal"><img src="img/sede-centro.webp" alt="Sede Casa Cury no Centro" loading="lazy"><div><b>Sede Casa Cury</b>Rua da Quitanda, 86, Centro. Base administrativa, 150 posições, auditório e studio de gravação.</div></div>
-   <div class="ph reveal"><img src="img/showroom-porto.webp" alt="Showroom Porto Maravilha" loading="lazy"><div><b>Showroom Porto</b>Porto Maravilha, perto da Rodoviária. 300 lugares, 6 maquetes e 4 decorados.</div></div>
-   <div class="ph reveal"><img src="img/loja-rio-energy.webp" alt="Loja Rio Energy" loading="lazy"><div><b>Loja Rio Energy</b>Rua Equador, 441, Porto Maravilha. 100 lugares, VLT na porta.</div></div>
-   <div class="ph reveal"><img src="img/showroom-barra.webp" alt="Showroom Barra Olímpica" loading="lazy"><div><b>Showroom Barra Olímpica</b>Ao lado da Linha Amarela e do BRT. 100 lugares e 2 decorados.</div></div>
-   <div class="ph reveal"><img src="img/stand-iraja.webp" alt="Stand Irajá" loading="lazy"><div><b>Stand Irajá</b>Ao lado da Av. Brasil. 200 lugares, 2 maquetes e 2 decorados.</div></div>
-  </div>
-  <div class="mini reveal">
-   <div><b>Central Zona Norte</b>Bonsucesso, acesso Av. Brasil e Linha Amarela</div>
-   <div><b>Stand Piedade</b>A 400 m da estação Supervia</div>
-   <div><b>Engenho Novo e Riachuelo</b>A 500 m da estação Riachuelo</div>
-  </div>
- </div>
-</section>
-
-<!-- LIDERANÇA -->
-<section class="lid" style="background:var(--bg2)">
- <div class="wrap">
-  <div class="center reveal">
-   <span class="tag">Quem conduz o seu processo seletivo</span>
-   <h2>Transformar oportunidades em <span class="gold">carreiras</span></h2>
-  </div>
-  <div class="card pess pess-solo reveal">
-   <img src="img/aritan.webp" alt="Aritan Nakia, Gerente de Negócios" loading="lazy" style="object-fit:contain;background:linear-gradient(180deg,#0E2350,#06122B)">
-   <div><h3>Aritan Nakia</h3><p class="cargo">Gerente de Negócios | Liderança Comercial | Desenvolvimento de Equipes</p>
-    <p>Profissional com mais de 15 anos de experiência no mercado imobiliário de Niterói e Rio de Janeiro, construindo uma trajetória marcada pela atuação comercial, gestão de negócios, desenvolvimento de equipes e formação de profissionais de alta performance.</p>
-    <p>Ao longo da minha carreira, tive experiências em empresas relevantes do setor imobiliário, como Direcional, Realiza, Via Sul, MP Construtora e CURY Construtora, ampliando minha experiência em vendas, lançamentos imobiliários, negociações, gestão comercial e relacionamento com clientes.</p>
-    <p>Minha atuação vai além da comercialização de imóveis. Acredito no desenvolvimento de pessoas, na formação de profissionais e na construção de carreiras sólidas no mercado imobiliário.</p>
-    <p>Atualmente, como Gerente de Negócios, conduzo processos seletivos, identifico novos talentos e acompanho os profissionais desde o primeiro contato com o mercado até seus primeiros resultados e sua primeira venda.</p>
-    <p class="proposito">Meu propósito é transformar oportunidades em carreiras, desenvolver talentos e construir equipes vencedoras.</p>
-    <div class="stats"><div><strong class="gold">+15 anos</strong>no mercado imobiliário</div><div><strong class="gold">5</strong>construtoras e incorporadoras</div><div><strong class="gold">Niterói e Rio</strong>área de atuação</div></div>
-    <div class="marcas"><span>Direcional</span><span>Realiza</span><span>Via Sul</span><span>MP Construtora</span><span>CURY Construtora</span></div>
-   </div>
   </div>
  </div>
 </section>
@@ -651,8 +733,10 @@ main>section.slide>.wrap{flex:none}
 <section class="final">
  <div class="wrap">
   <img class="logo" src="img/logo-cury-vendas.png" alt="Cury Vendas" loading="lazy">
-  <h2>Grandes marcas formam grandes profissionais.<br><span class="gold">Entre no time Cury Vendas.</span></h2>
-  <p class="lead" style="margin:10px auto 30px">Modelo de negócio eficiente. Operação estruturada. Crescimento consistente. Estes são os próximos passos depois desta apresentação:</p>
+  <h2>O sucesso está nas mãos de <span class="gold">quem age agora.</span></h2>
+  <p class="lead" style="margin:10px auto 8px">Na Cury, cada venda é mais do que um negócio: é a construção de um sonho. Aqui você tem a força de uma empresa sólida, o reconhecimento de um time campeão e as melhores recompensas do mercado.</p>
+  <p style="color:var(--gold2);font-weight:600;margin-bottom:28px">Cury: onde o corretor cresce junto com a empresa.</p>
+  <p class="lead" style="margin:0 auto 18px;font-size:15px">Próximos passos depois desta apresentação:</p>
   <div class="passos-final">
    <div class="card"><b>1</b><h3>Entrevista com análise de perfil</h3><p>Conversamos sobre o seu momento e definimos a sua categoria de entrada.</p></div>
    <div class="card"><b>2</b><h3>Matrícula no TTI e CRECI</h3><p>Orientamos cada documento: curso TTI, CRECI Estágio ou Definitivo.</p></div>
@@ -661,10 +745,19 @@ main>section.slide>.wrap{flex:none}
   </div>
   <p style="margin-top:30px;font-weight:700;letter-spacing:.06em;color:var(--gold2)">FORÇA, OUSADIA E DETERMINAÇÃO</p>
  </div>
-<div class="rod">
+</section>
+
+<!-- OBRIGADO -->
+<section class="cover obrigado" style="--bgimg:url(img/ctr-final.webp)">
+ <div class="wrap center reveal">
+  <img class="logo" src="img/logo-cury-vendas.png" alt="Cury Vendas" style="height:64px;width:auto;margin:0 auto 26px">
+  <h2 class="xl">Obrigado!</h2>
+  <p class="lead" style="margin:8px auto 0">Aritan · Gerente de Negócios · Niterói e Rio de Janeiro</p>
+  <div class="rod">
  Cury Vendas · Gerente de Negócios: Aritan (Niterói e Rio de Janeiro)<br>
  Valores de ganho são projeções de comissão e não representam garantia de renda. <a href="privacidade.html">Política de Privacidade</a>
 </div>
+ </div>
 </section>
 </main>
 
